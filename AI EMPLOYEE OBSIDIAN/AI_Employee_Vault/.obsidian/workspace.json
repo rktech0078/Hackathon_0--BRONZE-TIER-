@@ -13,28 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Welcome.md",
+                "file": "Dashboard.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Welcome"
-            }
-          }
-        ]
-      },
-      {
-        "id": "a8aaa257fecef9f4",
-        "type": "tabs",
-        "children": [
-          {
-            "id": "46414a331a1575c5",
-            "type": "leaf",
-            "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
+              "title": "Dashboard"
             }
           }
         ]
@@ -57,7 +41,7 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": true
+                "autoReveal": false
               },
               "icon": "lucide-folder-closed",
               "title": "Files"
@@ -94,7 +78,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 200
   },
   "right": {
     "id": "891f7dc3210f4b41",
@@ -110,6 +94,7 @@
             "state": {
               "type": "backlink",
               "state": {
+                "file": "Dashboard.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -119,7 +104,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks"
+              "title": "Backlinks for Dashboard"
             }
           },
           {
@@ -196,9 +181,19 @@
       "bases:Create new base": false
     }
   },
-  "active": "67b003cfb2a931d4",
+  "active": "3853373045dc00ed",
   "lastOpenFiles": [
+    "Company_Handbook.md",
+    "Done/a.txt",
+    "Inbox/a.txt",
+    "2026-02-09.md",
+    "Welcome.md",
+    "Dashboard.md",
+    "Needs_Action/a.txt",
+    "Inbox/check.txt",
     "create a link.md",
-    "Welcome.md"
+    "Done",
+    "Needs_Action",
+    "Untitled.md"
   ]
 }

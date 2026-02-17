@@ -1,0 +1,15 @@
+[project]
+name = "hackathon-0"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "asyncio>=4.0.0",
+    "openai>=1.0.0",
+    "openai-agents>=0.8.1",
+    "python-dotenv>=1.2.1",
+    "pyyaml>=6.0.3",
+    "rich>=14.3.2",
+    "watchdog>=6.0.0",
+]
